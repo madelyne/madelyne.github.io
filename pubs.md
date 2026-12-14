@@ -7,9 +7,9 @@ permalink: /writing/
 
 _academic_
 
-- Leo Cao, **Madelyne Xiao**, Jack West, Jonathan Mayer, Sarah Scheffler, Kassem Fawaz. _Age Against the Machine: Offline Model Extraction, Evaluation, and Evasion for Production Biometric Age Assurance Systems._ To appear, USENIX Security 2027.
-
 - **Madelyne Xiao**, Lena Habtu, Shaanan Cohney, Sarah Scheffler, Jonathan Mayer. _Real-World Adversarial Evaluation of Biometric Age Assurance Services._ To appear, USENIX Security 2027.
+
+- Leo Cao, **Madelyne Xiao**, Jack West, Jonathan Mayer, Sarah Scheffler, Kassem Fawaz. _Age Against the Machine: Offline Model Extraction, Evaluation, and Evasion for Production Biometric Age Assurance Systems._ To appear, USENIX Security 2027.
 
 - Nathan Reitinger, Noah Apthorpe, Konrad Kollnig, Aurelia Tamò-Larrieux, **Madelyne Xiao**, Serge Egelman, Michelle Mazurek. [_SoK: Measuring Compliance With Privacy and Data Protection Laws After the GDPR._](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7307500) Conditionally accepted, USENIX Security 2027. 
 
