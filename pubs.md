@@ -11,7 +11,7 @@ _academic_
 
 - Leo Cao, **Madelyne Xiao**, Jack West, Jonathan Mayer, Sarah Scheffler, Kassem Fawaz. _Age Against the Machine: Offline Model Extraction, Evaluation, and Evasion for Production Biometric Age Assurance Systems._ To appear, USENIX Security 2027.
 
-- Nathan Reitinger, Noah Apthorpe, Konrad Kollnig, Aurelia Tamò-Larrieux, **Madelyne Xiao**, Serge Egelman, Michelle Mazurek. [_SoK: Measuring Compliance With Privacy and Data Protection Laws After the GDPR._](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7307500) Conditionally accepted, USENIX Security 2027. 
+- Nathan Reitinger, Noah Apthorpe, Konrad Kollnig, Aurelia Tamò-Larrieux, **Madelyne Xiao**, Serge Egelman, Michelle Mazurek. [_SoK: Measuring Compliance With Privacy and Data Protection Laws After the GDPR._](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7307500) To appear, USENIX Security 2027. 
 
 - Yanzi Lin, Cheng Zhang, **Madelyne Xiao**, Lorrie Cranor, Sarah Scheffler. [_What Adults Will (and Won't) Do to Prove Their Age: Empirical Evidence from a Deceptive Web Experiment._](https://www.usenix.org/conference/usenixsecurity26/presentation/lin-yanzi) USENIX Security 2026. [[Technical Report](https://www.cs.cmu.edu/~sscheffl/docs/2026/AgeVerif2026.pdf)][[Artifacts](https://zenodo.org/records/20625009)]
 
