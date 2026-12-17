@@ -13,13 +13,15 @@ _academic_
 
 - Nathan Reitinger, Noah Apthorpe, Konrad Kollnig, Aurelia Tamò-Larrieux, **Madelyne Xiao**, Serge Egelman, Michelle Mazurek. [_SoK: Measuring Compliance With Privacy and Data Protection Laws After the GDPR._](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7307500) To appear, USENIX Security 2027. 
 
+- Sophie Luskin, Alejandro Cuevas, **Madelyne Xiao**, Mihir Kshirsagar. [_Public Sentiment around Age Assurance Implementation Methods._] In submission.
+
 - Yanzi Lin, Cheng Zhang, **Madelyne Xiao**, Lorrie Cranor, Sarah Scheffler. [_What Adults Will (and Won't) Do to Prove Their Age: Empirical Evidence from a Deceptive Web Experiment._](https://www.usenix.org/conference/usenixsecurity26/presentation/lin-yanzi) USENIX Security 2026. [[Technical Report](https://www.cs.cmu.edu/~sscheffl/docs/2026/AgeVerif2026.pdf)][[Artifacts](https://zenodo.org/records/20625009)]
 
 - **Madelyne Xiao**, Jonathan Mayer. [_SoK: Machine Learning for Misinformation Detection._](https://www.usenix.org/system/files/usenixsecurity25-xiao-madelyne.pdf) USENIX Security 2025. [[Artifacts](https://zenodo.org/records/15613696)]
 
 - **Madelyne Xiao**, Andrew Sellars, Sarah Scheffler. [_When Anti-Fraud Laws Become a Barrier to Computer Science Research._](https://arxiv.org/pdf/2502.02767) ACM CS+Law 2025.
 
-- **Madelyne Xiao**, Palak Jain, Micha Gorelick, Sarah Scheffler. [_Synopsis: Secure and Private Trend Inference from Encrypted Semantic Embeddings._](https://arxiv.org/abs/2505.23880) In submission 2024. [[Code](https://github.com/digital-witness-lab/synopsis/tree/main)]
+- **Madelyne Xiao**, Palak Jain, Micha Gorelick, Sarah Scheffler. [_Synopsis: Secure and Private Trend Inference from Encrypted Semantic Embeddings._](https://arxiv.org/abs/2505.23880) In submission. [[Code](https://github.com/digital-witness-lab/synopsis/tree/main)]
 
 - **Madelyne Xiao**, Mona Wang, Anunay Kulshrestha, Jonathan Mayer. [_Account Verification on Social Media: User Perceptions and Paid Enrollment_.](https://arxiv.org/abs/2304.14939) USENIX Security 2023. [[Wall Street Journal coverage](https://www.wsj.com/economy/jobs/elon-musk-sows-confusion-on-twitter-after-removing-legacy-check-marks-34abe752)][[Enforcement action](https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/2026-01/ACT_part1.pdf)]
 
