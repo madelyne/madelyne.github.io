@@ -31,7 +31,7 @@ _academic_
 
 - **Madelyne Xiao**, Prabakaran Ponraj, Weizao Chen, Bailey Kessing, Dimiter S. Dimitrov. [_Deep sequencing and Circos analyses of antibody libraries reveal antigen-driven selection of Ig VH Genes during HIV-1 infection._](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3889869/) Exp. Mol. Path. 2013 Dec; 95(3): 357-363.
 
-
+<!---
 _non-fiction_
 - [Goosebumps, b-horror](https://www.nytimes.com/2021/10/26/magazine/goosebumps.html), _The New York Times Magazine_, October 2021
 
@@ -50,7 +50,7 @@ _non-fiction_
 - [Disembodying the Body](https://web.archive.org/web/20170611075934/http://stanfordartsreview.com/disembodying-the-body/), _Stanford Arts Review_, May 2016
 
 - [Digital Dreamscapes](https://web.archive.org/web/20170611081613/http://stanfordartsreview.com/digital-dreamscapes/), _Stanford Arts Review_, February 2016
-   
+-->   
 
 _selected fact-checking_
 - ["The depressive realism of 'The Life of the Mind,'"](https://www.newyorker.com/books/under-review/the-depressive-realism-of-the-life-of-the-mind) by Jia Tolentino. newyorker.com, February 25 2021
